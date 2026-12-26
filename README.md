@@ -8,7 +8,25 @@ Lately I've been working on business integrations in Spring Boot: messaging plat
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oğulcan_Kırtay-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/o%C4%9Fulcan-k%C4%B1rtay/)
 [![Email](https://img.shields.io/badge/Email-ogulcankirtay8%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ogulcankirtay8@gmail.com)
 
-## Featured projects
+## Latest work
+
+### [Vigil](https://github.com/ogulcankirtay/vigil): uptime monitoring and public status pages
+Checks HTTP, TCP and heartbeat (cron job) monitors, opens and resolves incidents, sends alerts by e-mail and webhook, and publishes a status page. It is a self-hosted alternative to tools like UptimeRobot.
+- Runs safely on several instances: the scheduler claims due checks with `FOR UPDATE SKIP LOCKED` and leases.
+- Alerts are never lost or sent twice: a transactional outbox with retries and exponential backoff.
+- Live dashboard over Server-Sent Events. Checks run on virtual threads. An SSRF guard blocks private addresses.
+
+`Spring Boot 4` `Java 25` `PostgreSQL` `Flyway` `React` `Testcontainers` `Docker` `GitHub Actions`
+
+### [Slotly](https://github.com/ogulcankirtay/slotly): online appointment booking for small businesses
+Hair salons, clinics and studios share a booking link. Customers pick a service, staff member and time, and can cancel or reschedule from the link in their confirmation e-mail. The owner gets a staff calendar, reminders and insights.
+- No double booking, even under concurrent requests: a PostgreSQL exclusion constraint (`tstzrange` + GiST).
+- Availability engine written as a pure function: working hours, breaks, time off, buffers and DST changes.
+- Idempotent booking API, rate limiting, iCal feeds per staff member, and reminders sent through an outbox.
+
+`Spring Boot 4` `Java 25` `PostgreSQL` `React` `Tailwind` `Testcontainers` `Docker` `GitHub Actions`
+
+## Other projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -50,3 +68,5 @@ Lately I've been working on business integrations in Spring Boot: messaging plat
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat&logo=testcontainers&logoColor=white)
